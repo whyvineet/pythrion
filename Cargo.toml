@@ -1,3 +1,25 @@
 [workspace]
 resolver = "3"
 members = ["crates/*"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+repository = "https://github.com/whyvineet/pythrion"
+
+[workspace.dependencies]
+pythrion-common = { path = "crates/pythrion-common" }
+pythrion-diagnostics = { path = "crates/pythrion-diagnostics" }
+pythrion-frontend = { path = "crates/pythrion-frontend" }
+pythrion-types = { path = "crates/pythrion-types" }
+pythrion-ir = { path = "crates/pythrion-ir" }
+pythrion-codegen = { path = "crates/pythrion-codegen" }
+
+[workspace.lints.rust]
+unsafe_code = "deny"
+unused_must_use = "deny"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+dbg_macro = "warn"
+todo = "warn"

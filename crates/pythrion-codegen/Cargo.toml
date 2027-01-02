@@ -1,0 +1,14 @@
+[package]
+name = "pythrion-codegen"
+description = "Code generation for pythrion."
+version.workspace = true
+edition.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+pythrion-common.workspace = true
+pythrion-diagnostics.workspace = true
+pythrion-ir.workspace = true

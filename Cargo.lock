@@ -3,5 +3,58 @@
 version = 4
 
 [[package]]
-name = "pythrion"
+name = "pythrion-cli"
 version = "0.1.0"
+dependencies = [
+ "pythrion-codegen",
+ "pythrion-common",
+ "pythrion-diagnostics",
+ "pythrion-frontend",
+ "pythrion-ir",
+ "pythrion-types",
+]
+
+[[package]]
+name = "pythrion-codegen"
+version = "0.1.0"
+dependencies = [
+ "pythrion-common",
+ "pythrion-diagnostics",
+ "pythrion-ir",
+]
+
+[[package]]
+name = "pythrion-common"
+version = "0.1.0"
+
+[[package]]
+name = "pythrion-diagnostics"
+version = "0.1.0"
+dependencies = [
+ "pythrion-common",
+]
+
+[[package]]
+name = "pythrion-frontend"
+version = "0.1.0"
+dependencies = [
+ "pythrion-common",
+ "pythrion-diagnostics",
+]
+
+[[package]]
+name = "pythrion-ir"
+version = "0.1.0"
+dependencies = [
+ "pythrion-common",
+ "pythrion-types",
+]
+
+[[package]]
+name = "pythrion-types"
+version = "0.1.0"
+dependencies = [
+ "pythrion-common",
+ "pythrion-diagnostics",
+ "pythrion-frontend",
+]

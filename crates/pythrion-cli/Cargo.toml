@@ -1,0 +1,21 @@
+[package]
+name = "pythrion-cli"
+description = "The pythrion command-line interface."
+version.workspace = true
+edition.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[[bin]]
+name = "pythrion"
+path = "src/main.rs"
+
+[dependencies]
+pythrion-common.workspace = true
+pythrion-diagnostics.workspace = true
+pythrion-frontend.workspace = true
+pythrion-types.workspace = true
+pythrion-ir.workspace = true
+pythrion-codegen.workspace = true

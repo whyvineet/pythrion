@@ -1,0 +1,9 @@
+[package]
+name = "pythrion-common"
+description = "Shared utilities for pythrion."
+version.workspace = true
+edition.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
