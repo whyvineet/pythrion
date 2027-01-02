@@ -34,3 +34,8 @@ def calculate(a: int, b: int) -> int:
 def main() -> None:
     answer: int = calculate(20, 22)
     print(answer)
+```
+
+## **License**
+
+To be decided.
